@@ -20,7 +20,7 @@ import Orders from "./pages/customer/Orders";
 import Dashboard from "./pages/admin/Dashboard";
 import ManageMedicines from "./pages/admin/ManageMedicines";
 import AdminLogin from "./pages/admin/AdminLogin";
-import "./styles/global.css";
+
 
 // Protected Route Component
 const ProtectedRoute = ({ children, adminOnly = false }) => {
@@ -44,9 +44,9 @@ const ProtectedRoute = ({ children, adminOnly = false }) => {
 // Layout Component
 const Layout = ({ children }) => {
   return (
-    <div className="app-container">
+    <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
       <Header />
-      <main className="main-content">{children}</main>
+      <main style={{ flex: 1 }}>{children}</main>
       <Footer />
     </div>
   );
